@@ -28,7 +28,7 @@ and I am building a group that does the same.
 
 <!-- BLOG-POST-LIST:START -->
 * [Announcing mesoscopy: a GUI for running experiments](http://julienbarrier.eu/blog/2026/10/04/mesoscopy.html) - 4 Oct 2026
-* [I am joining MPI-FKF](http://julienbarrier.eu/blog/2025/12/03/hiring.html) - 3 Dec 2025
-* [Manchester scientists found novel one-dimensional superconductor](http://julienbarrier.eu/blog/press/2024/04/24/1Dproximity.html) - 24 Apr 2024<!-- BLOG-POST-LIST:END -->
+* [Graphene study provides evidence for unconventional superconductivity](http://julienbarrier.eu/blog/press/2026/09/08/prx-screening.html) - 8 Sep 2026
+* [I am joining MPI-FKF](http://julienbarrier.eu/blog/2025/12/03/hiring.html) - 3 Dec 2025<!-- BLOG-POST-LIST:END -->
 
 see more on [julienbarrier.eu](https://julienbarrier.eu/blog)
